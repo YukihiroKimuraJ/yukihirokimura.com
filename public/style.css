@@ -30,7 +30,7 @@ body {
   font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", "Helvetica Neue",
         "Hiragino Sans", "Noto Sans JP", sans-serif;
 }
-:lang(ja) { line-height: 1.8; }
+body:lang(ja) { line-height: 1.8; }
 h1, h2, h3, p, ul, figure, fieldset { margin: 0; padding: 0; }
 ul { list-style: none; }
 
@@ -77,6 +77,10 @@ h1:lang(ja) { letter-spacing: .02em; line-height: 1.15; }
 .lede:lang(ja) { font-size: 1.125rem; line-height: 1.85; }
 .stack { margin-top: 1.25rem; color: var(--muted); }
 
+/* 404 */
+.missing { padding: clamp(4rem, 18vh, 10rem) 0; }
+.missing h1 { font-size: clamp(2rem, 6vw, 3.5rem); word-break: keep-all; }
+
 /* Error budget figure */
 .budget svg { display: block; width: 100%; height: auto; }
 .budget .cell { fill: var(--cell); }
@@ -84,7 +88,7 @@ h1:lang(ja) { letter-spacing: .02em; line-height: 1.15; }
 .budget figcaption { margin-top: 1rem; font-size: .9375rem; color: var(--muted); }
 .budget strong { color: var(--burn); font-weight: 650; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .slo { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; border: 0; margin-top: .5rem; }
-.slo[hidden] { display: none; }
+@media (scripting: none) { .slo { display: none; } }
 .slo legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .slo label {
   position: relative;

@@ -23,6 +23,5 @@ function show(slo) {
   document.querySelector("#downtime").textContent = duration(seconds);
 }
 
-form.hidden = false;
 form.addEventListener("change", (event) => show(Number(event.target.value)));
 show(Number(form.querySelector(":checked").value)); // browsers restore the choice on reload
