@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yukihiro Kimura, Site Reliability Engineer in Tokyo</title>
+<meta name="description" content="Site Reliability Engineer in Tokyo. Writing about agent-driven development, infrastructure, and observability.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111413" media="(prefers-color-scheme: dark)">
+
+<link rel="canonical" href="https://yukihirokimura.com/en/">
+<link rel="alternate" hreflang="en" href="https://yukihirokimura.com/en/">
+<link rel="alternate" hreflang="ja" href="https://yukihirokimura.com/">
+<link rel="alternate" hreflang="x-default" href="https://yukihirokimura.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yukihiro Kimura">
+<meta property="og:title" content="Yukihiro Kimura, Site Reliability Engineer in Tokyo">
+<meta property="og:description" content="Site Reliability Engineer in Tokyo. Writing about agent-driven development, infrastructure, and observability.">
+<meta property="og:url" content="https://yukihirokimura.com/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://yukihirokimura.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yukihiro Kimura, Site Reliability Engineer, Tokyo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@yukihirokimuraj">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="/budget.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yukihiro Kimura",
+  "url": "https://yukihirokimura.com/",
+  "email": "mailto:me@yukihirokimura.com",
+  "jobTitle": "Site Reliability Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tokyo", "addressCountry": "JP" },
+  "sameAs": [
+    "https://github.com/YukihiroKimuraJ",
+    "https://zenn.dev/yukihirokimuraj",
+    "https://dev.to/yukihirokimura",
+    "https://x.com/yukihirokimuraj"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="top">
+    <a href="#projects">Projects</a>
+    <a href="#writing">Writing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="lang" href="/" lang="ja" hreflang="ja">日本語</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1>Yukihiro Kimura</h1>
+      <p class="lede">Site Reliability Engineer in Tokyo. I work on infrastructure, observability, and how much of the work can actually be handed to coding agents.</p>
+      <p class="stack">Claude Code, AWS, Terraform, Python</p>
+    </div>
+
+    <figure class="budget">
+      <svg viewBox="0 0 298 238" role="img" aria-label="A grid of 720 squares, one for each hour in 30 days. The hours an SLO allows to be down are filled in red.">
+        <defs>
+          <pattern id="hours" width="10" height="10" patternUnits="userSpaceOnUse">
+            <rect class="cell" width="8" height="8"/>
+          </pattern>
+        </defs>
+        <rect width="298" height="238" fill="url(#hours)"/>
+        <g class="burn">
+          <rect x="110" y="80" width="8" height="5.76"/>
+          <rect x="110" y="90" width="8" height="0"/>
+          <rect x="110" y="100" width="8" height="0"/>
+          <rect x="110" y="110" width="8" height="0"/>
+          <rect x="110" y="120" width="8" height="0"/>
+          <rect x="110" y="130" width="8" height="0"/>
+          <rect x="110" y="140" width="8" height="0"/>
+          <rect x="110" y="150" width="8" height="0"/>
+        </g>
+      </svg>
+      <figcaption>
+        <p aria-live="polite">Thirty days, one square per hour. An SLO of <span id="slo">99.9%</span> leaves <strong id="downtime">43m 12s</strong> of downtime, shown in red.</p>
+        <fieldset class="slo">
+          <legend>SLO target</legend>
+          <label><input type="radio" name="slo" value="99"><span>99%</span></label>
+          <label><input type="radio" name="slo" value="99.5"><span>99.5%</span></label>
+          <label><input type="radio" name="slo" value="99.9" checked><span>99.9%</span></label>
+          <label><input type="radio" name="slo" value="99.95"><span>99.95%</span></label>
+          <label><input type="radio" name="slo" value="99.99"><span>99.99%</span></label>
+        </fieldset>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="part" id="projects">
+    <h2>Projects</h2>
+    <ul class="items projects">
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/error-budget-calc">error-budget-calc</a></h3>
+          <p>Work out the error budget for your own SLO, window and downtime so far.</p>
+          <p class="meta">TypeScript, in Japanese. <a href="https://yukihirokimuraj.github.io/error-budget-calc/">Open the calculator</a></p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/kev-notifier">kev-notifier</a></h3>
+          <p>Posts new entries in CISA’s Known Exploited Vulnerabilities catalog to Slack. CISA retired the RSS feed, so this polls the official JSON and diffs it.</p>
+          <p class="meta">Go, runs on GitHub Actions</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/readslip">readslip</a></h3>
+          <p>Turns the page you are reading into a one-page summary with a diagram, using a browser extension and a small local server that asks the Claude CLI.</p>
+          <p class="meta">Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/cloudops-monitor">cloudops-monitor</a></h3>
+          <p>Checks many HTTP endpoints at once and writes structured JSON logs.</p>
+          <p class="meta">Go, Docker, Terraform</p>
+        </li>
+    </ul>
+  </section>
+
+  <section class="part" id="writing">
+    <h2>Writing</h2>
+    <ul class="items">
+        <li>
+          <h3><a href="https://dev.to/yukihirokimura/claude-does-not-have-one-memory-system-a-map-of-chat-claude-code-and-the-api-1g8j" hreflang="en">Claude Does Not Have One Memory System: A Map of Chat, Claude Code, and the API</a></h3>
+          <p class="meta">August 2026. Also <a href="https://zenn.dev/yukihirokimuraj/articles/claude-memory-map" hreflang="ja">in Japanese</a></p>
+        </li>
+        <li>
+          <h3><a href="https://dev.to/yukihirokimura/i-automated-my-weight-logging-into-notion-and-gave-myself-a-new-daily-chore-2coa" hreflang="en">I automated my weight logging into Notion, and gave myself a new daily chore</a></h3>
+          <p class="meta">July 2026. Also <a href="https://zenn.dev/yukihirokimuraj/articles/afe22b0e3ffd97" hreflang="ja">in Japanese</a></p>
+        </li>
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/2a79afcbaaec05" lang="ja" hreflang="ja">Go 1.21 slogで構造化ログを実装する</a></h3>
+          <p class="meta">December 2025. In Japanese: structured logging with slog in Go 1.21</p>
+        </li>
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/13ee8236b029d6" lang="ja" hreflang="ja">レガシーインフラエンジニアがGo言語でURL監視ツールを作った話</a></h3>
+          <p class="meta">December 2025. In Japanese: how a legacy infrastructure engineer built a URL monitor in Go</p>
+        </li>
+    </ul>
+  </section>
+
+  <section class="part" id="about">
+    <h2>About</h2>
+    <div class="about">
+      <p>I have led an SRE team at a Japanese SaaS company since May 2026. The work covers SLIs and SLOs, AWS infrastructure managed with Terraform, and security in the delivery pipeline: SBOMs, vulnerability scanning and audit logs.</p>
+      <p>Before that I spent eight years in infrastructure engineering at a package software vendor, most recently leading a team of six. I hold 12 AWS certifications.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <a class="mail" href="mailto:me@yukihirokimura.com">me@yukihirokimura.com</a>
+  <ul>
+    <li><a rel="me" href="https://github.com/YukihiroKimuraJ">GitHub</a></li>
+    <li><a rel="me" href="https://zenn.dev/yukihirokimuraj">Zenn</a></li>
+    <li><a rel="me" href="https://dev.to/yukihirokimura">DEV</a></li>
+    <li><a rel="me" href="https://x.com/yukihirokimuraj">X</a></li>
+  </ul>
+</footer>
+</body>
+</html>

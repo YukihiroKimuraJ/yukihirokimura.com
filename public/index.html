@@ -1,172 +1,172 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yukihiro Kimura</title>
-<meta name="description" content="Site Reliability Engineer in Tokyo. Writing about agent-driven development, infrastructure, and observability.">
+<title>Yukihiro Kimura | 東京のSRE</title>
+<meta name="description" content="東京のSRE(Site Reliability Engineer)。エージェントを使った開発、インフラ、オブザーバビリティについて書いています。">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111413" media="(prefers-color-scheme: dark)">
+
+<link rel="canonical" href="https://yukihirokimura.com/">
+<link rel="alternate" hreflang="en" href="https://yukihirokimura.com/en/">
+<link rel="alternate" hreflang="ja" href="https://yukihirokimura.com/">
+<link rel="alternate" hreflang="x-default" href="https://yukihirokimura.com/">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yukihiro Kimura">
-<meta property="og:description" content="Site Reliability Engineer in Tokyo. Writing about agent-driven development, infrastructure, and observability.">
+<meta property="og:site_name" content="Yukihiro Kimura">
+<meta property="og:title" content="Yukihiro Kimura | 東京のSRE">
+<meta property="og:description" content="東京のSRE(Site Reliability Engineer)。エージェントを使った開発、インフラ、オブザーバビリティについて書いています。">
 <meta property="og:url" content="https://yukihirokimura.com/">
-<meta name="twitter:card" content="summary">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://yukihirokimura.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yukihiro Kimura, Site Reliability Engineer, Tokyo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@yukihirokimuraj">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌘</text></svg>">
-
-<style>
-  :root {
-    --bg:      #fdfdfc;
-    --fg:      #1a1a18;
-    --muted:   #6b6b66;
-    --rule:    #e4e4e0;
-    --accent:  #b4472f;
-    --measure: 34rem;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg:     #14140f;
-      --fg:     #eae8e3;
-      --muted:  #96948d;
-      --rule:   #2c2c26;
-      --accent: #e8836a;
-    }
-  }
-
-  *, *::before, *::after { box-sizing: border-box; }
-
-  html { -webkit-text-size-adjust: 100%; }
-
-  body {
-    margin: 0;
-    padding: clamp(3rem, 12vh, 8rem) 1.5rem 4rem;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI",
-                 "Helvetica Neue", "Hiragino Sans", "Noto Sans JP", sans-serif;
-    font-size: 17px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  main { max-width: var(--measure); margin: 0 auto; }
-
-  h1 {
-    margin: 0 0 .75rem;
-    font-size: clamp(1.9rem, 6vw, 2.5rem);
-    font-weight: 620;
-    letter-spacing: -.021em;
-    line-height: 1.15;
-  }
-
-  .subtitle {
-    margin: 0 0 1.1rem;
-    color: var(--muted);
-    font-size: 1.02rem;
-    text-wrap: pretty;
-  }
-
-  .stack {
-    margin: 0 0 2.75rem;
-    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-    font-size: .78rem;
-    letter-spacing: .04em;
-    color: var(--muted);
-  }
-  .stack span { opacity: .5; padding: 0 .15em; }
-
-  h2 {
-    margin: 0 0 .9rem;
-    font-size: .7rem;
-    font-weight: 600;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: var(--muted);
-    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-  }
-
-  section + section { margin-top: 2.25rem; }
-
-  ul { margin: 0; padding: 0; list-style: none; }
-
-  li {
-    display: grid;
-    grid-template-columns: 5rem 1fr;
-    align-items: baseline;
-    padding: .3rem 0;
-  }
-  @media (max-width: 26rem) {
-    li { grid-template-columns: 1fr; }
-  }
-
-  .projects li { grid-template-columns: 11rem 1fr; }
-  @media (max-width: 32rem) {
-    .projects li { grid-template-columns: 1fr; }
-  }
-
-  a {
-    color: var(--fg);
-    justify-self: start;
-    text-decoration: underline;
-    text-decoration-color: var(--rule);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
-    transition: color .2s ease, text-decoration-color .2s ease;
-  }
-  a:hover, a:focus-visible {
-    color: var(--accent);
-    text-decoration-color: var(--accent);
-  }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-
-  .note { color: var(--muted); font-size: .88rem; }
-
-  .contact {
-    margin-top: 2.75rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
-  }
-  .contact a { font-size: 1.02rem; }
-</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="/budget.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yukihiro Kimura",
+  "url": "https://yukihirokimura.com/",
+  "email": "mailto:me@yukihirokimura.com",
+  "jobTitle": "Site Reliability Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tokyo", "addressCountry": "JP" },
+  "sameAs": [
+    "https://github.com/YukihiroKimuraJ",
+    "https://zenn.dev/yukihirokimuraj",
+    "https://dev.to/yukihirokimura",
+    "https://x.com/yukihirokimuraj"
+  ]
+}
+</script>
 </head>
 <body>
-<main>
-  <h1>Yukihiro Kimura</h1>
-  <p class="subtitle">
-    Site Reliability Engineer in Tokyo. I work on infrastructure, observability,
-    and how much of the work can actually be handed to coding agents.
-  </p>
-  <p class="stack">Claude Code<span>/</span>AWS<span>/</span>Terraform<span>/</span>Python</p>
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+  <nav class="top">
+    <a href="#projects">プロジェクト</a>
+    <a href="#writing">記事</a>
+    <a href="#about">経歴</a>
+    <a href="#contact">連絡先</a>
+    <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
+  </nav>
+</header>
 
-  <section>
-    <h2>Projects</h2>
-    <ul class="projects">
-      <li><a href="https://github.com/YukihiroKimuraJ/error-budget-calc">error-budget-calc</a> <span class="note">SLO error budgets</span></li>
-      <li><a href="https://github.com/YukihiroKimuraJ/kev-notifier">kev-notifier</a> <span class="note">CISA KEV → Slack, in Go</span></li>
-      <li><a href="https://github.com/YukihiroKimuraJ/cloudops-monitor">cloudops-monitor</a> <span class="note">endpoint monitoring, in Go</span></li>
+<main id="main">
+  <section class="hero">
+    <div>
+      <h1 lang="en">Yukihiro Kimura</h1>
+      <p class="lede">東京で働くSREです。インフラとオブザーバビリティ、そして仕事のどこまでをコーディングエージェントに任せられるかに取り組んでいます。</p>
+      <p class="stack">Claude Code, AWS, Terraform, Python</p>
+    </div>
+
+    <figure class="budget">
+      <svg viewBox="0 0 298 238" role="img" aria-label="30日間を1時間ごとに分けた720個のマス目。SLOで許容される停止時間が赤く塗られている。">
+        <defs>
+          <pattern id="hours" width="10" height="10" patternUnits="userSpaceOnUse">
+            <rect class="cell" width="8" height="8"/>
+          </pattern>
+        </defs>
+        <rect width="298" height="238" fill="url(#hours)"/>
+        <g class="burn">
+          <rect x="110" y="80" width="8" height="5.76"/>
+          <rect x="110" y="90" width="8" height="0"/>
+          <rect x="110" y="100" width="8" height="0"/>
+          <rect x="110" y="110" width="8" height="0"/>
+          <rect x="110" y="120" width="8" height="0"/>
+          <rect x="110" y="130" width="8" height="0"/>
+          <rect x="110" y="140" width="8" height="0"/>
+          <rect x="110" y="150" width="8" height="0"/>
+        </g>
+      </svg>
+      <figcaption>
+        <p aria-live="polite">30日間を1時間1マスで表した図です。SLOが<span id="slo">99.9%</span>なら、止まってよい時間は赤い部分の<strong id="downtime">43分12秒</strong>です。</p>
+        <fieldset class="slo">
+          <legend>SLO目標</legend>
+          <label><input type="radio" name="slo" value="99"><span>99%</span></label>
+          <label><input type="radio" name="slo" value="99.5"><span>99.5%</span></label>
+          <label><input type="radio" name="slo" value="99.9" checked><span>99.9%</span></label>
+          <label><input type="radio" name="slo" value="99.95"><span>99.95%</span></label>
+          <label><input type="radio" name="slo" value="99.99"><span>99.99%</span></label>
+        </fieldset>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="part" id="projects">
+    <h2>プロジェクト</h2>
+    <ul class="items projects">
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/error-budget-calc">error-budget-calc</a></h3>
+          <p>SLO、計測期間、累積ダウンタイムからエラーバジェットを計算します。</p>
+          <p class="meta">TypeScript。<a href="https://yukihirokimuraj.github.io/error-budget-calc/">計算ツールを開く</a></p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/kev-notifier">kev-notifier</a></h3>
+          <p>CISAのKEV(悪用が確認された脆弱性)カタログの新規追加をSlackに通知します。RSSの提供が終わったため、公式JSONを定期取得して差分を見ています。</p>
+          <p class="meta">Go、GitHub Actionsで動作</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/readslip">readslip</a></h3>
+          <p>読んでいるWebページを、図入りの1ページの要約にします。ブラウザ拡張と、Claude CLIに依頼する小さなローカルサーバーの組み合わせです。</p>
+          <p class="meta">Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/YukihiroKimuraJ/cloudops-monitor">cloudops-monitor</a></h3>
+          <p>多数のHTTPエンドポイントを並行して監視し、構造化されたJSONログを出力します。</p>
+          <p class="meta">Go、Docker、Terraform</p>
+        </li>
     </ul>
   </section>
 
-  <section>
-    <h2>Writing</h2>
-    <ul>
-      <li><a href="https://zenn.dev/yukihirokimuraj">Zenn</a> <span class="note">Japanese</span></li>
-      <li><a href="https://dev.to/yukihirokimura">DEV</a> <span class="note">English</span></li>
+  <section class="part" id="writing">
+    <h2>記事</h2>
+    <ul class="items">
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/claude-memory-map" hreflang="ja">Claudeの「記憶」はどこにある？ チャット・Claude Code・APIの境界を整理する</a></h3>
+          <p class="meta">2026年8月。<a href="https://dev.to/yukihirokimura/claude-does-not-have-one-memory-system-a-map-of-chat-claude-code-and-the-api-1g8j" hreflang="en">英語版</a></p>
+        </li>
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/afe22b0e3ffd97" hreflang="ja">体重を自動でNotionに記録したかったが、毎朝アプリを開く仕事が残った</a></h3>
+          <p class="meta">2026年7月。<a href="https://dev.to/yukihirokimura/i-automated-my-weight-logging-into-notion-and-gave-myself-a-new-daily-chore-2coa" hreflang="en">英語版</a></p>
+        </li>
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/2a79afcbaaec05" hreflang="ja">Go 1.21 slogで構造化ログを実装する</a></h3>
+          <p class="meta">2025年12月</p>
+        </li>
+        <li>
+          <h3><a href="https://zenn.dev/yukihirokimuraj/articles/13ee8236b029d6" hreflang="ja">レガシーインフラエンジニアがGo言語でURL監視ツールを作った話</a></h3>
+          <p class="meta">2025年12月</p>
+        </li>
     </ul>
   </section>
 
-  <section>
-    <h2>Elsewhere</h2>
-    <ul>
-      <li><a href="https://github.com/YukihiroKimuraJ">GitHub</a> <span class="note">code</span></li>
-      <li><a href="https://x.com/yukihirokimuraj">X</a> <span class="note">@yukihirokimuraj</span></li>
-    </ul>
-  </section>
-
-  <section class="contact">
-    <a href="mailto:me@yukihirokimura.com">me@yukihirokimura.com</a>
+  <section class="part" id="about">
+    <h2>経歴</h2>
+    <div class="about">
+      <p>2026年5月から、日本のSaaS企業でSREチームのリーダーを務めています。SLI/SLOの定義と導入、TerraformによるAWSの管理に加え、SBOM、脆弱性スキャン、監査ログといったセキュリティも担当しています。</p>
+      <p>それ以前はパッケージソフトウェア企業で8年間インフラエンジニアとして働き、直近では6人のチームを率いていました。AWS認定を12個保有しています。</p>
+    </div>
   </section>
 </main>
+
+<footer class="foot" id="contact">
+  <a class="mail" href="mailto:me@yukihirokimura.com">me@yukihirokimura.com</a>
+  <ul>
+    <li><a rel="me" href="https://github.com/YukihiroKimuraJ">GitHub</a></li>
+    <li><a rel="me" href="https://zenn.dev/yukihirokimuraj">Zenn</a></li>
+    <li><a rel="me" href="https://dev.to/yukihirokimura">DEV</a></li>
+    <li><a rel="me" href="https://x.com/yukihirokimuraj">X</a></li>
+  </ul>
+</footer>
 </body>
 </html>
