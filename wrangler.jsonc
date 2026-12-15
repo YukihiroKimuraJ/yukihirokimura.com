@@ -7,7 +7,9 @@
   // publicly fetchable static assets — /.git/config, /.git/objects/* and the
   // rest become readable over HTTP.
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    // Unknown paths get public/404.html with a real 404 status.
+    "not_found_handling": "404-page"
   },
 
   // yukihirokimura.com is the canonical hostname. Serving the same page on
