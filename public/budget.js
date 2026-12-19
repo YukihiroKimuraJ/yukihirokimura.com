@@ -25,3 +25,14 @@ function show(slo) {
 
 form.addEventListener("change", (event) => show(Number(event.target.value)));
 show(Number(form.querySelector(":checked").value)); // browsers restore the choice on reload
+
+const clock = document.querySelector("time");
+const tokyo = new Intl.DateTimeFormat("en-GB", {
+  timeZone: "Asia/Tokyo", hour: "2-digit", minute: "2-digit", second: "2-digit"
+});
+function tick() {
+  clock.textContent = tokyo.format(new Date());
+}
+tick();
+setInterval(tick, 1000);
+form.classList.add("ready");

@@ -6,8 +6,8 @@
 <title>Yukihiro Kimura, Site Reliability Engineer in Tokyo</title>
 <meta name="description" content="Site Reliability Engineer in Tokyo. Writing about agent-driven development, infrastructure, and observability.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111413" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8f7f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
 
 <link rel="canonical" href="https://yukihirokimura.com/en/">
 <link rel="alternate" hreflang="en" href="https://yukihirokimura.com/en/">
@@ -51,24 +51,64 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header>
+<header id="top">
+  <a class="brand" href="#top" aria-label="Yukihiro Kimura">YK<span>.</span></a>
   <nav class="top">
     <a href="#projects">Projects</a>
     <a href="#writing">Writing</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
-    <a class="lang" href="/" lang="ja" hreflang="ja">日本語</a>
+    <a class="lang" href="/" lang="ja" hreflang="ja">JA</a>
   </nav>
 </header>
 
 <main id="main">
   <section class="hero">
-    <div>
-      <h1>Yukihiro Kimura</h1>
-      <p class="lede">Site Reliability Engineer in Tokyo. I work on infrastructure, observability, and how much of the work can actually be handed to coding agents.</p>
-      <p class="stack">Claude Code, AWS, Terraform, Python</p>
+    <div class="intro">
+      <p class="role" lang="en">Site Reliability Engineer</p>
+      <h1 lang="en">Yukihiro<br> Kimura<span>.</span></h1>
+      <p class="lede">Based in Tokyo, I work on infrastructure and observability, exploring how much of the work I can hand over to coding agents.</p>
+      <div class="actions">
+        <a href="#projects">View projects <b aria-hidden="true">↓</b></a>
+        <a href="https://github.com/YukihiroKimuraJ">GitHub <b aria-hidden="true">↗</b></a>
+      </div>
     </div>
+    <div class="scape" aria-hidden="true">
+      <div class="sun"></div>
+      <img src="/ridge.png" alt="" width="2400" height="1500">
+      <i></i><i></i><i></i>
+    </div>
+    <div class="location" lang="en">Tokyo, JP <time></time> JST</div>
+  </section>
 
+  <section class="part" id="projects">
+    <h2 lang="en"><small>01 /</small> Projects</h2>
+    <ul class="items projects">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 18a10 10 0 1 1 18 0H3ZM12 14l5-6M6 12h1m5-6v1"/></svg>
+          <h3><a href="https://github.com/YukihiroKimuraJ/error-budget-calc">error-budget-calc</a></h3>
+          <p>Work out the error budget for your own SLO, window and downtime so far.</p>
+          <p class="meta">TypeScript, in Japanese. <a href="https://yukihirokimuraj.github.io/error-budget-calc/">Open the calculator</a></p>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM12 8v5m0 3v.2"/></svg>
+          <h3><a href="https://github.com/YukihiroKimuraJ/kev-notifier">kev-notifier</a></h3>
+          <p>Posts new entries in CISA’s Known Exploited Vulnerabilities catalog to Slack. CISA retired the RSS feed, so this polls the official JSON and diffs it.</p>
+          <p class="meta">Go, runs on GitHub Actions</p>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5ZM9 10h6m-6 4h6m-6 4h3"/></svg>
+          <h3><a href="https://github.com/YukihiroKimuraJ/readslip">readslip</a></h3>
+          <p>Turns the page you are reading into a one-page summary with a diagram, using a browser extension and a small local server that asks the Claude CLI.</p>
+          <p class="meta">Python</p>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12h5l3-8 5 16 4-11 2 3h3"/></svg>
+          <h3><a href="https://github.com/YukihiroKimuraJ/cloudops-monitor">cloudops-monitor</a></h3>
+          <p>Checks many HTTP endpoints at once and writes structured JSON logs.</p>
+          <p class="meta">Go, Docker, Terraform</p>
+        </li>
+    </ul>
     <figure class="budget">
       <svg viewBox="0 0 298 238" role="img" aria-label="A grid of 720 squares, one for each hour in 30 days. The hours an SLO allows to be down are filled in red.">
         <defs>
@@ -89,6 +129,7 @@
         </g>
       </svg>
       <figcaption>
+        <h3>Error budget</h3>
         <p aria-live="polite">Thirty days, one square per hour. An SLO of <span id="slo">99.9%</span> leaves <strong id="downtime">43m 12s</strong> of downtime, shown in red.</p>
         <fieldset class="slo">
           <legend>SLO target</legend>
@@ -102,34 +143,8 @@
     </figure>
   </section>
 
-  <section class="part" id="projects">
-    <h2>Projects</h2>
-    <ul class="items projects">
-        <li>
-          <h3><a href="https://github.com/YukihiroKimuraJ/error-budget-calc">error-budget-calc</a></h3>
-          <p>Work out the error budget for your own SLO, window and downtime so far.</p>
-          <p class="meta">TypeScript, in Japanese. <a href="https://yukihirokimuraj.github.io/error-budget-calc/">Open the calculator</a></p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/YukihiroKimuraJ/kev-notifier">kev-notifier</a></h3>
-          <p>Posts new entries in CISA’s Known Exploited Vulnerabilities catalog to Slack. CISA retired the RSS feed, so this polls the official JSON and diffs it.</p>
-          <p class="meta">Go, runs on GitHub Actions</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/YukihiroKimuraJ/readslip">readslip</a></h3>
-          <p>Turns the page you are reading into a one-page summary with a diagram, using a browser extension and a small local server that asks the Claude CLI.</p>
-          <p class="meta">Python</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/YukihiroKimuraJ/cloudops-monitor">cloudops-monitor</a></h3>
-          <p>Checks many HTTP endpoints at once and writes structured JSON logs.</p>
-          <p class="meta">Go, Docker, Terraform</p>
-        </li>
-    </ul>
-  </section>
-
   <section class="part" id="writing">
-    <h2>Writing</h2>
+    <h2 lang="en"><small>02 /</small> Writing</h2>
     <ul class="items">
         <li>
           <h3><a href="https://dev.to/yukihirokimura/claude-does-not-have-one-memory-system-a-map-of-chat-claude-code-and-the-api-1g8j" hreflang="en">Claude Does Not Have One Memory System: A Map of Chat, Claude Code, and the API</a></h3>
@@ -151,15 +166,17 @@
   </section>
 
   <section class="part" id="about">
-    <h2>About</h2>
+    <h2 lang="en"><small>03 /</small> About</h2>
     <div class="about">
       <p>I have led an SRE team at a Japanese SaaS company since May 2026. The work covers SLIs and SLOs, AWS infrastructure managed with Terraform, and security in the delivery pipeline: SBOMs, vulnerability scanning and audit logs.</p>
       <p>Before that I spent eight years in infrastructure engineering at a package software vendor, most recently leading a team of six. I hold 12 AWS certifications.</p>
+      <p class="stack">Claude Code　AWS　Terraform　Python</p>
     </div>
   </section>
 </main>
 
 <footer class="foot" id="contact">
+  <h2 lang="en"><small>04 /</small> Contact</h2>
   <a class="mail" href="mailto:me@yukihirokimura.com">me@yukihirokimura.com</a>
   <ul>
     <li><a rel="me" href="https://github.com/YukihiroKimuraJ">GitHub</a></li>
@@ -167,6 +184,7 @@
     <li><a rel="me" href="https://dev.to/yukihirokimura">DEV</a></li>
     <li><a rel="me" href="https://x.com/yukihirokimuraj">X</a></li>
   </ul>
+  <a class="up" href="#top">↑ Top</a>
 </footer>
 </body>
 </html>
